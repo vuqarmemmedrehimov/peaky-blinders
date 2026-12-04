@@ -81,3 +81,15 @@ document.addEventListener('scroll', () => {
         }
     }
 })
+
+document.querySelector('#burger').addEventListener('click', () => {
+    document.querySelector('aside').style.display = 'block'
+})
+
+document.querySelector('aside > div').addEventListener('click', function(e) {
+    e.stopPropagation()
+})
+
+document.querySelector('aside').addEventListener('click', () => {
+    document.querySelector('aside').style.display = 'none'
+})

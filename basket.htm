@@ -22,7 +22,7 @@
         <header class="text-white sticky top-0 right-0 z-99 w-full">
             <nav class="bg-black">
                 <div class="container-brand-header grid grid-cols-[1fr_auto_1fr] md:grid-cols-[auto_auto_1fr]">
-                    <div class="flex cursor-pointer items-center -mr-4 col-start-1 md:hidden">
+                    <div id="burger" class="flex cursor-pointer items-center -mr-4 col-start-1 md:hidden">
                         <div class="flex justify-center items-center size-10 mx-2 bg-black">
                             <svg class="text-[20px] leading-[.05em] h-5" aria-hidden="true" focusable="false" data-prefix="fal" data-icon="bars" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
                                 <path fill="currentColor" d="M0 80C0 71.16 7.164 64 16 64H432C440.8 64 448 71.16 448 80C448 88.84 440.8 96 432 96H16C7.164 96 0 88.84 0 80zM0 240C0 231.2 7.164 224 16 224H432C440.8 224 448 231.2 448 240C448 248.8 440.8 256 432 256H16C7.164 256 0 248.8 0 240zM432 416H16C7.164 416 0 408.8 0 400C0 391.2 7.164 384 16 384H432C440.8 384 448 391.2 448 400C448 408.8 440.8 416 432 416z"></path>
@@ -92,6 +92,33 @@
                 </div>
             </nav>
         </header>
+        <aside style="display: none;" class="fixed top-0 left-0 z-100 bg-black/20 w-full h-full">
+            <div class="bg-black p-4 overflow-auto text-white min-h-full h-dvh max-w-55">
+                <div class="mt-5 flex flex-col font-roboto">
+                    <h4 class="p-[.1rem_.3rem] mb-6 text-[1.2rem]/normal font-bold">
+                        <a href="men.htm">Men</a>
+                    </h4>
+                    <h4 class="p-[.1rem_.3rem] mb-6 text-[1.2rem]/normal font-bold">
+                        <a href="men.htm">Women</a>
+                    </h4>
+                    <h4 class="p-[.1rem_.3rem] mb-6 text-[1.2rem]/normal font-bold">
+                        <a href="men.htm">T-Shirts</a>
+                    </h4>
+                    <h4 class="p-[.1rem_.3rem] mb-6 text-[1.2rem]/normal font-bold">
+                        <a href="men.htm">Sweatshirts & Hoodies</a>
+                    </h4>
+                    <h4 class="p-[.1rem_.3rem] mb-6 text-[1.2rem]/normal font-bold">
+                        <a href="men.htm">Oversized</a>
+                    </h4>
+                    <h4 class="p-[.1rem_.3rem] mb-6 text-[1.2rem]/normal font-bold">
+                        <a href="men.htm">Accessories</a>
+                    </h4>
+                    <h4 class="p-[.1rem_.3rem] mb-6 text-[1.2rem]/normal font-bold">
+                        <a href="men.htm">Gift Guide</a>
+                    </h4>
+                </div>
+            </div>
+        </aside>
         
         <main>
             <section class="relative after:content-[''] after:absolute after:top-0
