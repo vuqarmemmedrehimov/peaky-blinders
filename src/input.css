@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --breakpoint-lg: 62rem;
+    --breakpoint-xl: 75rem;
+    --font-courier: "Courier Prime";
+    --font-roboto: "Roboto Condensed";
+}
+
+@layer components {
+    .container-brand {
+        @apply mx-auto md:max-w-180 lg:max-w-240 xl:max-w-285;
+    }
+    .container-brand-header {
+        @apply mx-auto lg:max-w-240 xl:max-w-285;
+    }
+    .swiper-button-disabled {
+        @apply hidden!;
+    }
+}
