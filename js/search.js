@@ -17,7 +17,7 @@ function search() {
         else {
             searchContainer.innerHTML = data.products.map(prod => `
             
-                <div class="flex flex-col cursor-pointer">
+                <div onclick="location.href='detail.htm?id=${prod.id}'" class="flex flex-col cursor-pointer">
                     <div class="relative pb-[100%]">
                         <img class="absolute top-0 min-h-full max-h-full min-w-full object-cover object-center" src="${prod.image}" alt="img" />
                     </div>
